@@ -1,0 +1,748 @@
+{
+	"analyses" : 
+	[
+		{
+			"dynamicModule" : 
+			{
+				"analysisEntry" : "ClassicalMetaAnalysis",
+				"moduleMaintainer" : "JASP Team <info@jasp-stats.org>",
+				"moduleName" : "jaspMetaAnalysis",
+				"moduleVersion" : "0.95.5",
+				"moduleWebsite" : "jasp-stats.org"
+			},
+			"hasReport" : false,
+			"id" : 0,
+			"name" : "ClassicalMetaAnalysis",
+			"options" : 
+			{
+				".meta" : 
+				{
+					"bubblePlotSelectedVariable" : 
+					{
+						"shouldEncode" : true
+					},
+					"bubblePlotSeparateLines" : 
+					{
+						"shouldEncode" : true
+					},
+					"bubblePlotSeparatePlots" : 
+					{
+						"shouldEncode" : true
+					},
+					"clustering" : 
+					{
+						"shouldEncode" : true
+					},
+					"effectSize" : 
+					{
+						"shouldEncode" : true
+					},
+					"effectSizeModelTerms" : 
+					{
+						"shouldEncode" : true
+					},
+					"effectSizeStandardError" : 
+					{
+						"shouldEncode" : true
+					},
+					"estimatedMarginalMeansEffectSizeSelectedVariables" : 
+					{
+						"shouldEncode" : true
+					},
+					"estimatedMarginalMeansHeterogeneitySelectedVariables" : 
+					{
+						"shouldEncode" : true
+					},
+					"fixParametersWeightsVariable" : 
+					{
+						"shouldEncode" : true
+					},
+					"forestPlotEstimatedMarginalMeansSelectedVariables" : 
+					{
+						"shouldEncode" : true
+					},
+					"forestPlotMappingColor" : 
+					{
+						"shouldEncode" : true
+					},
+					"forestPlotMappingShape" : 
+					{
+						"shouldEncode" : true
+					},
+					"forestPlotStudyInformationAggregateBy" : 
+					{
+						"shouldEncode" : true
+					},
+					"forestPlotStudyInformationOrderBy" : 
+					{
+						"shouldEncode" : true
+					},
+					"forestPlotStudyInformationSelectedVariables" : 
+					{
+						"shouldEncode" : true
+					},
+					"forestPlotStudyInformationSelectedVariablesSettings" : 
+					{
+						"shouldEncode" : true
+					},
+					"heterogeneityModelTerms" : 
+					{
+						"shouldEncode" : true
+					},
+					"predictors" : 
+					{
+						"shouldEncode" : true
+					},
+					"studyLabels" : 
+					{
+						"shouldEncode" : true
+					},
+					"subgroup" : 
+					{
+						"shouldEncode" : true
+					}
+				},
+				"addOmnibusModeratorTestEffectSizeCoefficients" : false,
+				"addOmnibusModeratorTestEffectSizeCoefficientsValues" : "(1, 2)",
+				"addOmnibusModeratorTestHeterogeneityCoefficients" : false,
+				"addOmnibusModeratorTestHeterogeneityCoefficientsValues" : "(1, 2)",
+				"advancedExtendMetaforCall" : false,
+				"advancedExtendMetaforCallCode" : "",
+				"bubblePlotBubblesJitter" : 1.0,
+				"bubblePlotBubblesRelativeSize" : 1.0,
+				"bubblePlotBubblesSize" : "weight",
+				"bubblePlotBubblesTransparency" : 0.90000000000000002,
+				"bubblePlotConfidenceIntervals" : true,
+				"bubblePlotConfidenceIntervalsTransparency" : 0.29999999999999999,
+				"bubblePlotLegendPosition" : "right",
+				"bubblePlotPredictionIntervals" : true,
+				"bubblePlotPredictionIntervalsTransparency" : 0.10000000000000001,
+				"bubblePlotRelativeSizeText" : 1.5,
+				"bubblePlotSdFactorCovariates" : 1.0,
+				"bubblePlotSelectedVariable" : 
+				{
+					"optionKey" : "variable",
+					"types" : [],
+					"value" : []
+				},
+				"bubblePlotSeparateLines" : 
+				{
+					"optionKey" : "variable",
+					"types" : [],
+					"value" : []
+				},
+				"bubblePlotSeparatePlots" : 
+				{
+					"optionKey" : "variable",
+					"types" : [],
+					"value" : []
+				},
+				"bubblePlotTheme" : "jasp",
+				"clustering" : 
+				{
+					"types" : [],
+					"value" : ""
+				},
+				"clusteringSmallSampleCorrection" : true,
+				"clusteringUseClubSandwich" : true,
+				"colorPalette" : "colorblind",
+				"computeCovarianceMatrix" : true,
+				"confidenceIntervals" : true,
+				"confidenceIntervalsLevel" : 0.94999999999999996,
+				"contrastsEffectSize" : false,
+				"contrastsEffectSizePValueAdjustment" : "none",
+				"contrastsHeterogeneity" : false,
+				"contrastsHeterogeneityPValueAdjustment" : "none",
+				"diagnosticsCasewiseDiagnostics" : false,
+				"diagnosticsCasewiseDiagnosticsDifferenceInCoefficients" : false,
+				"diagnosticsCasewiseDiagnosticsExportToDataset" : false,
+				"diagnosticsCasewiseDiagnosticsExportToDatasetInfluentialIndicatorOnly" : true,
+				"diagnosticsCasewiseDiagnosticsIncludePredictors" : false,
+				"diagnosticsCasewiseDiagnosticsShowInfluentialOnly" : false,
+				"diagnosticsPlotsBaujat" : false,
+				"diagnosticsPlotsProfileLikelihood" : false,
+				"diagnosticsResidualFunnel" : true,
+				"diagnosticsVarianceInflationFactor" : false,
+				"diagnosticsVarianceInflationFactorAggregate" : true,
+				"effectSize" : 
+				{
+					"types" : 
+					[
+						"scale"
+					],
+					"value" : "Logit_ES"
+				},
+				"effectSizeModelIncludeIntercept" : true,
+				"effectSizeModelTerms" : 
+				{
+					"optionKey" : "components",
+					"types" : [],
+					"value" : []
+				},
+				"effectSizeStandardError" : 
+				{
+					"types" : 
+					[
+						"scale"
+					],
+					"value" : "SE_Logit"
+				},
+				"estimatedMarginalMeansEffectSize" : true,
+				"estimatedMarginalMeansEffectSizeAddAdjustedEstimate" : false,
+				"estimatedMarginalMeansEffectSizeSdFactorCovariates" : 1.0,
+				"estimatedMarginalMeansEffectSizeSelectedVariables" : 
+				{
+					"optionKey" : "variable",
+					"types" : [],
+					"value" : []
+				},
+				"estimatedMarginalMeansEffectSizeTestAgainst" : false,
+				"estimatedMarginalMeansEffectSizeTestAgainstValue" : 0.0,
+				"estimatedMarginalMeansHeterogeneity" : true,
+				"estimatedMarginalMeansHeterogeneityAddAdjustedEstimate" : false,
+				"estimatedMarginalMeansHeterogeneitySdFactorCovariates" : 1.0,
+				"estimatedMarginalMeansHeterogeneitySelectedVariables" : 
+				{
+					"optionKey" : "variable",
+					"types" : [],
+					"value" : []
+				},
+				"estimatedMarginalMeansHeterogeneityTransformation" : "tau",
+				"fitMeasures" : false,
+				"fixParametersTau2" : false,
+				"fixParametersTau2Value" : 1.0,
+				"fixParametersWeights" : false,
+				"fixParametersWeightsVariable" : 
+				{
+					"types" : "unknown",
+					"value" : ""
+				},
+				"fixedEffectTest" : "knha",
+				"forestPlotAllignLeftPanel" : "right",
+				"forestPlotAuxiliaryAddVerticalLine" : false,
+				"forestPlotAuxiliaryAddVerticalLine2" : false,
+				"forestPlotAuxiliaryAddVerticalLineValue" : 0.0,
+				"forestPlotAuxiliaryAddVerticalLineValue2" : 0.0,
+				"forestPlotAuxiliaryAdjustWidthBasedOnText" : true,
+				"forestPlotAuxiliaryDigits" : 2,
+				"forestPlotAuxiliaryEffectLabel" : "Effect Size",
+				"forestPlotAuxiliaryPlotColor" : "black",
+				"forestPlotAuxiliarySetXAxisLimit" : false,
+				"forestPlotAuxiliarySetXAxisLimitLower" : -1.0,
+				"forestPlotAuxiliarySetXAxisLimitUpper" : 1.0,
+				"forestPlotAuxiliaryTestsInformation" : "statisticAndPValue",
+				"forestPlotConditionalEstimates" : false,
+				"forestPlotEffectSizeFixedEffectEstimate" : false,
+				"forestPlotEffectSizeFixedEffectTest" : true,
+				"forestPlotEffectSizeModerationTest" : true,
+				"forestPlotEffectSizePooledEstimate" : true,
+				"forestPlotEffectSizePooledEstimateTest" : true,
+				"forestPlotEstimatedMarginalMeans" : false,
+				"forestPlotEstimatedMarginalMeansAdjustedEffectSizeEstimate" : false,
+				"forestPlotEstimatedMarginalMeansCoefficientTests" : true,
+				"forestPlotEstimatedMarginalMeansCoefficientTestsAgainst" : 0.0,
+				"forestPlotEstimatedMarginalMeansCoefficientTestsAgainst0" : true,
+				"forestPlotEstimatedMarginalMeansSelectedVariables" : 
+				{
+					"optionKey" : "variable",
+					"types" : [],
+					"value" : []
+				},
+				"forestPlotEstimatedMarginalMeansTermTests" : true,
+				"forestPlotEstimatesAndConfidenceIntervals" : true,
+				"forestPlotHeterogeneityEstimateH2" : true,
+				"forestPlotHeterogeneityEstimateI2" : true,
+				"forestPlotHeterogeneityEstimateTau" : true,
+				"forestPlotHeterogeneityEstimateTau2" : true,
+				"forestPlotHeterogeneityModerationTest" : true,
+				"forestPlotHeterogeneityTest" : true,
+				"forestPlotMappingColor" : 
+				{
+					"types" : "unknown",
+					"value" : ""
+				},
+				"forestPlotMappingShape" : 
+				{
+					"types" : "unknown",
+					"value" : ""
+				},
+				"forestPlotModelInformation" : true,
+				"forestPlotPredictionIntervals" : true,
+				"forestPlotPublicationBiasTest" : false,
+				"forestPlotRelativeSizeAxisLabels" : 1.0,
+				"forestPlotRelativeSizeEstimates" : 1.0,
+				"forestPlotRelativeSizeLeftPanel" : 0.5,
+				"forestPlotRelativeSizeMiddlePanel" : 1.0,
+				"forestPlotRelativeSizeRightPanel" : 0.5,
+				"forestPlotRelativeSizeRow" : 1.0,
+				"forestPlotRelativeSizeText" : 1.0,
+				"forestPlotStudyInformation" : true,
+				"forestPlotStudyInformationAggregateBy" : 
+				{
+					"types" : "unknown",
+					"value" : ""
+				},
+				"forestPlotStudyInformationAggregateMethod" : "boxplot",
+				"forestPlotStudyInformationAggregateMethodBubbleRelativeSize" : 1.0,
+				"forestPlotStudyInformationOrderAscending" : false,
+				"forestPlotStudyInformationOrderBy" : 
+				{
+					"types" : "unknown",
+					"value" : ""
+				},
+				"forestPlotStudyInformationPredictedEffects" : false,
+				"forestPlotStudyInformationSecondaryConfidenceInterval" : false,
+				"forestPlotStudyInformationSecondaryConfidenceIntervalLevel" : 0.89000000000000001,
+				"forestPlotStudyInformationSelectedVariables" : 
+				{
+					"types" : 
+					[
+						"nominal",
+						"nominal"
+					],
+					"value" : 
+					[
+						"Study_Label",
+						"Ethnic_Community"
+					]
+				},
+				"forestPlotStudyInformationSelectedVariablesSettings" : 
+				[
+					{
+						"alignment" : "left",
+						"title" : "Author",
+						"value" : 
+						{
+							"types" : 
+							[
+								"nominal"
+							],
+							"value" : 
+							[
+								"Study_Label"
+							]
+						},
+						"width" : 1.0
+					},
+					{
+						"alignment" : "left",
+						"title" : "Ethnic Community",
+						"value" : 
+						{
+							"types" : 
+							[
+								"nominal"
+							],
+							"value" : 
+							[
+								"Ethnic_Community"
+							]
+						},
+						"width" : 1.0
+					}
+				],
+				"forestPlotStudyInformationStudyWeights" : false,
+				"forestPlotSubgroupFullDatasetEstimatedMarginalMeans" : true,
+				"forestPlotSubgroupFullDatasetModelInformation" : true,
+				"forestPlotSubgroupPanelsWithinSubgroup" : false,
+				"forestPlotTestsInRightPanel" : false,
+				"heterogeneityH2" : true,
+				"heterogeneityI2" : true,
+				"heterogeneityModelIncludeIntercept" : true,
+				"heterogeneityModelLink" : "log",
+				"heterogeneityModelTerms" : 
+				{
+					"optionKey" : "components",
+					"types" : [],
+					"value" : []
+				},
+				"heterogeneityTau" : true,
+				"heterogeneityTau2" : true,
+				"includeFullDatasetInSubgroupAnalysis" : false,
+				"metaregressionCoefficientCorrelationMatrix" : false,
+				"metaregressionCoefficientEstimates" : true,
+				"metaregressionTermTests" : true,
+				"method" : "equalEffects",
+				"optimizerConvergenceRelativeTolerance" : false,
+				"optimizerConvergenceRelativeToleranceValue" : 1e-08,
+				"optimizerConvergenceTolerance" : false,
+				"optimizerConvergenceToleranceValue" : 1.0,
+				"optimizerFinalTrustRegionRadius" : false,
+				"optimizerFinalTrustRegionRadiusValue" : 1.0,
+				"optimizerInitialTau2" : false,
+				"optimizerInitialTau2Value" : 1.0,
+				"optimizerInitialTrustRegionRadius" : false,
+				"optimizerInitialTrustRegionRadiusValue" : 1.0,
+				"optimizerMaximumEvaluations" : false,
+				"optimizerMaximumEvaluationsValue" : 250,
+				"optimizerMaximumIterations" : false,
+				"optimizerMaximumIterationsValue" : 150,
+				"optimizerMaximumRestarts" : false,
+				"optimizerMaximumRestartsValue" : 3,
+				"optimizerMaximumTau2" : false,
+				"optimizerMaximumTau2Value" : 100.0,
+				"optimizerMethod" : "nlminb",
+				"optimizerMinimumTau2" : false,
+				"optimizerMinimumTau2Value" : 9.9999999999999995e-07,
+				"optimizerStepAdjustment" : false,
+				"optimizerStepAdjustmentValue" : 1.0,
+				"permutationTest" : false,
+				"permutationTestIteration" : 1000,
+				"permutationTestType" : "approximate",
+				"plotHeight" : 320,
+				"plotWidth" : 480,
+				"predictionIntervals" : true,
+				"predictors" : 
+				{
+					"types" : [],
+					"value" : []
+				},
+				"randomEffectsConfidenceIntervals" : false,
+				"randomEffectsTestInclusion" : false,
+				"seed" : 1,
+				"setSeed" : false,
+				"showMetaforRCode" : false,
+				"standardErrors" : true,
+				"studyLabels" : 
+				{
+					"types" : 
+					[
+						"nominal"
+					],
+					"value" : "Study_Label"
+				},
+				"subgroup" : 
+				{
+					"types" : [],
+					"value" : ""
+				},
+				"transformEffectSize" : "none",
+				"useSparseMatricies" : false,
+				"weightedEstimation" : true
+			},
+			"progress" : null,
+			"rSources" : {},
+			"results" : 
+			{
+				".meta" : 
+				[
+					{
+						"info" : "",
+						"meta" : 
+						[
+							{
+								"info" : "",
+								"name" : "modelSummaryContainer_testsTable",
+								"title" : "Meta-Analytic Tests",
+								"type" : "table"
+							},
+							{
+								"info" : "",
+								"name" : "modelSummaryContainer_pooledEstimatesTable",
+								"title" : "Meta-Analytic Estimates",
+								"type" : "table"
+							}
+						],
+						"name" : "modelSummaryContainer",
+						"title" : "Model Summary",
+						"type" : "collection"
+					},
+					{
+						"info" : "",
+						"name" : "forestPlot",
+						"title" : "Forest Plot",
+						"type" : "image"
+					},
+					{
+						"info" : "",
+						"name" : "residualFunnelPlot",
+						"title" : "Residual Funnel Plot",
+						"type" : "image"
+					}
+				],
+				"citation" : 
+				[
+					"JASP Team (2026). JASP (Version 0.96) [Computer software]."
+				],
+				"forestPlot" : 
+				{
+					"aspectRatio" : 0.0,
+					"convertible" : true,
+					"data" : "resources/0/_0_t1784175944710.png",
+					"editOptions" : 
+					{
+						"errorType" : "validationError",
+						"reasonNotEditable" : "This plot cannot be edited because it consists of multiple smaller figures."
+					},
+					"editable" : false,
+					"errorType" : "validationError",
+					"height" : 500,
+					"interactive" : false,
+					"interactiveConvertError" : "",
+					"interactiveJsonData" : "",
+					"name" : "forestPlot",
+					"reasonNotEditable" : "This plot cannot be edited because it consists of multiple smaller figures.",
+					"revision" : 0,
+					"status" : "complete",
+					"title" : "Forest Plot",
+					"width" : 1000
+				},
+				"modelSummaryContainer" : 
+				{
+					"collection" : 
+					{
+						"modelSummaryContainer_pooledEstimatesTable" : 
+						{
+							"casesAcrossColumns" : false,
+							"data" : 
+							[
+								{
+									"est" : "-1.457895",
+									"lCi" : "-1.794102",
+									"lPi" : "",
+									"par" : "Pooled effect",
+									"se" : "0.1625244",
+									"uCi" : "-1.121687",
+									"uPi" : ""
+								}
+							],
+							"footnotes" : [],
+							"name" : "modelSummaryContainer_pooledEstimatesTable",
+							"overTitle" : false,
+							"schema" : 
+							{
+								"fields" : 
+								[
+									{
+										"name" : "par",
+										"title" : "",
+										"type" : "string"
+									},
+									{
+										"format" : "sf:4;dp:3",
+										"name" : "est",
+										"title" : "Estimate",
+										"type" : "number"
+									},
+									{
+										"format" : "sf:4;dp:3",
+										"name" : "se",
+										"title" : "Standard Error",
+										"type" : "number"
+									},
+									{
+										"format" : "sf:4;dp:3",
+										"name" : "lCi",
+										"overTitle" : "95% CI",
+										"title" : "Lower",
+										"type" : "number"
+									},
+									{
+										"format" : "sf:4;dp:3",
+										"name" : "uCi",
+										"overTitle" : "95% CI",
+										"title" : "Upper",
+										"type" : "number"
+									},
+									{
+										"format" : "sf:4;dp:3",
+										"name" : "lPi",
+										"overTitle" : "95% PI",
+										"title" : "Lower",
+										"type" : "number"
+									},
+									{
+										"format" : "sf:4;dp:3",
+										"name" : "uPi",
+										"overTitle" : "95% PI",
+										"title" : "Upper",
+										"type" : "number"
+									}
+								]
+							},
+							"status" : "complete",
+							"title" : "Meta-Analytic Estimates"
+						},
+						"modelSummaryContainer_testsTable" : 
+						{
+							"casesAcrossColumns" : false,
+							"data" : 
+							[
+								{
+									"pval" : 1.1795115853025852e-05,
+									"stat" : "Q\u2091(23) = 63.48",
+									"test" : "Heterogeneity"
+								},
+								{
+									"pval" : 5.6987326016940835e-09,
+									"stat" : "t(23) = -8.97",
+									"test" : "Pooled effect"
+								}
+							],
+							"footnotes" : [],
+							"name" : "modelSummaryContainer_testsTable",
+							"overTitle" : false,
+							"schema" : 
+							{
+								"fields" : 
+								[
+									{
+										"name" : "test",
+										"title" : "",
+										"type" : "string"
+									},
+									{
+										"name" : "stat",
+										"title" : "Test",
+										"type" : "string"
+									},
+									{
+										"format" : "dp:3;p:.001",
+										"name" : "pval",
+										"title" : "p",
+										"type" : "pvalue"
+									}
+								]
+							},
+							"status" : "complete",
+							"title" : "Meta-Analytic Tests"
+						}
+					},
+					"initCollapsed" : false,
+					"name" : "modelSummaryContainer",
+					"title" : "Model Summary"
+				},
+				"name" : "",
+				"residualFunnelPlot" : 
+				{
+					"aspectRatio" : 0.0,
+					"convertible" : true,
+					"data" : "resources/0/_1_t1784175955100.png",
+					"editOptions" : 
+					{
+						"error" : "success",
+						"xAxis" : 
+						{
+							"settings" : 
+							{
+								"breaks" : 
+								[
+									-3,
+									-2,
+									-1,
+									0,
+									1,
+									2,
+									3
+								],
+								"breaksType" : "range",
+								"expand" : 
+								[
+									0.050000000000000003,
+									0,
+									0.050000000000000003,
+									0
+								],
+								"labels" : 
+								[
+									"-3",
+									"-2",
+									"-1",
+									"0",
+									"1",
+									"2",
+									"3"
+								],
+								"limits" : 
+								[
+									-3,
+									3
+								],
+								"limitsType" : "breaks",
+								"range" : 
+								[
+									-3,
+									3,
+									1
+								],
+								"title" : "Residual Value",
+								"titleType" : "character"
+							},
+							"type" : "ScaleContinuous"
+						},
+						"yAxis" : 
+						{
+							"settings" : 
+							{
+								"breaks" : 
+								[
+									-1.2,
+									-1,
+									-0.80000000000000004,
+									-0.59999999999999998,
+									-0.40000000000000002,
+									-0.20000000000000001,
+									0
+								],
+								"breaksType" : "manual",
+								"expand" : 
+								[
+									0.050000000000000003,
+									0,
+									0.050000000000000003,
+									0
+								],
+								"labels" : 
+								[
+									"1.2",
+									"1.0",
+									"0.8",
+									"0.6",
+									"0.4",
+									"0.2",
+									"0.0"
+								],
+								"limits" : 
+								[
+									-1.2,
+									0
+								],
+								"limitsType" : "breaks",
+								"range" : 
+								[
+									-1.2,
+									0,
+									0.20000000000000001
+								],
+								"title" : "Standard Error",
+								"titleType" : "character"
+							},
+							"type" : "ScaleContinuous"
+						}
+					},
+					"editable" : false,
+					"errorType" : "fatalError",
+					"height" : 1073,
+					"interactive" : true,
+					"interactiveConvertError" : "",
+					"interactiveJsonData" : "resources/0/_2_t1784175956592.json",
+					"name" : "residualFunnelPlot",
+					"reasonNotEditable" : "unknown reason",
+					"revision" : 0,
+					"status" : "complete",
+					"title" : "Residual Funnel Plot",
+					"width" : 1576
+				}
+			},
+			"rfile" : "",
+			"saveState" : "default",
+			"status" : "complete",
+			"title" : "Classical Meta-Analysis",
+			"titleDef" : "Classical Meta-Analysis",
+			"userdata" : null
+		}
+	],
+	"autoSaveDescription" : "JASP_Ethnobotany_Postpartum_All_Sensitivity.csv autosaved<br>Full path: <code>D:/My File/JASP_Ethnobotany_Postpartum_All_Sensitivity.csv</code>",
+	"autoSaveFileName" : "JASP_Ethnobotany_Postpartum_All_Sensitivity.csv",
+	"meta" : null
+}

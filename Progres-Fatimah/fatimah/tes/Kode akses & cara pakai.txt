@@ -1,0 +1,38 @@
+Dashboard Formasi CPNS 2024 · S1 Teknik Informatika
+
+Link dashboard : https://formasi-cpns.pages.dev/
+Kode akses     : tin83
+
+Cara pakai:
+1. Buka link dashboard.
+2. Pilih jurusan S1 Teknik Informatika.
+3. Masukkan kode akses, lalu klik Buka dashboard.
+
+File Excel berisi data yang sama, lengkap dengan ringkasan dan filter.
+
+------------------------------------------------------------
+KETENTUAN PENGGUNAAN — mohon dibaca
+------------------------------------------------------------
+Dengan membuka dashboard atau file Excel ini, kamu setuju bahwa:
+
+1. Kode akses, link, dan file Excel ini hanya untuk pemakaian pribadi.
+2. Dilarang membagikan kode akses, link folder, maupun file Excel
+   ke orang lain, grup WhatsApp/Telegram, atau media sosial tanpa
+   persetujuan pemilik.
+3. Dilarang menjual ulang, menyalin, mengunggah ulang, atau
+   menyebarluaskan isi dashboard/Excel dalam bentuk apa pun,
+   termasuk tangkapan layar untuk tujuan komersial.
+4. Kode akses dapat diganti sewaktu-waktu jika ditemukan
+   penyebaran atau penyalahgunaan.
+
+Terima kasih sudah menghargai. 🙏
+
+------------------------------------------------------------
+CATATAN DATA
+------------------------------------------------------------
+- Sumber: data formasi CPNS 2024 dari SSCASN, diolah.
+- Data ini adalah REFERENSI, bukan formasi yang sedang dibuka.
+  Formasi, kuota, dan persyaratan CPNS 2026 bisa berbeda;
+  selalu cek pengumuman resmi di sscasn.bkn.go.id.
+- Dashboard ini bukan produk resmi BKN/KemenPAN-RB dan tidak
+  menjamin kelulusan.

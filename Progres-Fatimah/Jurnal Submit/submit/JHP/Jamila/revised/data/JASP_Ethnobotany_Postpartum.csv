@@ -1,0 +1,25 @@
+﻿Study_Label,Etnic,Logit_ES,SE_Logit,Variance,Event_Zingiberaceae,Total_Species,Proportion_Zingiberaceae,Island,Ethnic_Community,Year,Scope,Study_ID,,,;
+Pradita et al. (2021) , Dayak Paus and Malay,-1.011600912,0.412861412,0.170454545,8,30,0.266666667,Kalimantan,Dayak Paus and Malay,2021,Postpartum mother and child; mother-only species not fully separated,S01,,,
+Yustika et al. (2022) , Malay (Tanjung Pura),-1.386294361,0.395284708,0.15625,8,40,0.2,Sumatra,Malay (Tanjung Pura),2022,Postpartum-specific,S02,,,;
+Santoso et al. (2019) , Dayak Tomun,-1.178654996,0.571771875,0.326923077,4,17,0.235294118,Kalimantan,Dayak Tomun,2019,Pregnancy and postpartum combined,S03,,,;
+Minarno et al. (2025) , Madurese (Pasean),-1.15267951,0.468292906,0.219298246,6,25,0.24,Java,Madurese (Pasean),2025,Postpartum-specific,S04,,,;
+Wijaya & Dewi (2020) , 12 ethnic communities in North Maluku,-4.060443011,1.008583848,1.017241379,1,59,0.016949153,Maluku,12 ethnic communities in North Maluku,2020,Postpartum subset extracted from a pre/postpartum study,S05,,,;
+Lestari et al. (2025) , Sindang Kelingi Ilir,-1.791759469,0.763762616,0.583333333,2,14,0.142857143,Sumatra,Sindang Kelingi Ilir,2025,Postpartum-specific exploratory inventory,S06,,,;
+Panjaitan et al. (2026a) , Malay (Bentunai),0,0.534522484,0.285714286,7,14,0.5,Kalimantan,Malay (Bentunai),2026,Postpartum-specific,S07,,,;
+Alfiani et al. (2026) , Singkil,-1.945910149,0.534522484,0.285714286,4,32,0.125,Sumatra,Singkil,2026,Postpartum-specific,S08,,, ;
+"Jubaidah et al. (2023) ,"" Aceh, Singkil, Javanese, Alas, and Pakpak"",-1.767661918,0.408958906,0.167247387,7,48,0.145833333,Sumatra,""Aceh, Singkil, Javanese, Alas, and Pakpak"",2023,Postpartum-specific"; multi-ethnic article-level dataset,S09,,,
+Hasriani et al. (2023) , Buton and Muna,-1.897119985,0.619139187,0.383333333,3,23,0.130434783,Sulawesi,Buton and Muna,2023,Postpartum-specific; ethnic groups combined,S10,,,
+Azizah et al. (2023) , Madurese (Pamekasan),0,0.5,0.25,8,16,0.5,Java,Madurese (Pamekasan),2023,Postpartum-specific,S11,,,;
+Rohmat et al. (2019) , Dayak Ngaju,-2.341805806,0.468220855,0.219230769,5,57,0.087719298,Kalimantan,Dayak Ngaju,2019,Pregnancy and postpartum combined,S12,,,;
+Alfi et al. (2026) , Madurese (Kraksaan),-0.405465108,0.527046277,0.277777778,6,15,0.4,Java,Madurese (Kraksaan),2026,Postpartum-specific,S13,,,;
+Panjaitan et al. (2026b) , Madurese (Mekar Sari),0.15415068,0.55634864,0.30952381,7,13,0.538461538,Kalimantan,Madurese (Mekar Sari),2026,Maternity care; postpartum use dominates but scope is broader,S14,,,
+Rubiah et al. (2024) , Acehnese (Pasie Raya),-1.504077397,0.78173596,0.611111111,2,11,0.181818182,Sumatra,Acehnese (Pasie Raya),2024,Postpartum-specific,S15,,,;
+Rahayu et al. (2019) , Sundanese (Cimande),-1.466337069,0.369800131,0.136752137,9,48,0.1875,Java,Sundanese (Cimande),2019,Postpartum mother subset; newborn-only species excluded,S16,,,
+Agata et al. (2022) , Dayak Sawe,-0.606135804,0.507519219,0.257575758,6,17,0.352941176,Kalimantan,Dayak Sawe,2022,Postpartum-specific,S17,,,;
+"Silalahi et al. (2020) , Minangkabau,-2.564949357,0.59914469,0.358974359,3,42,0.071428571,Sumatra,Minangkabau,2020,""Pregnancy, childbirth, and postpartum combined"",S18,,,";
+"Oktavia et al. (2023) , Sundanese (Bandung),-1.658228077,0.545544726,0.297619048,4,25,0.16,Java,Sundanese (Bandung),2023,""Pregnancy, childbirth, and postpartum combined"",S19,,,";
+Mulyanto et al. (2024) , Kasepuhan (Sundanese),-2.238046572,0.371931893,0.138333333,8,83,0.096385542,Java,Kasepuhan (Sundanese),2024,Postpartum-specific medicinal foods,S20,,,;
+Muslichah et al. (2021) , Madurese (Bangkalan),-2.143980063,0.272908715,0.074479167,15,143,0.104895105,Java,Madurese (Bangkalan),2021,Postpartum-specific,S21,,,;
+Peli et al. (2020) , Malay (Sekura),-1.887069649,0.479898979,0.23030303,5,38,0.131578947,Kalimantan,Malay (Sekura),2020,Prepartum and postpartum combined,S22,,,;
+Zumaidar et al. (2019) , Acehnese (Pidie),-1.15267951,0.468292906,0.219298246,6,25,0.24,Sumatra,Acehnese (Pidie),2019,Postpartum-specific,S23,,,;
+Panjaitan et al. (2025) , Dayak Kalis,-0.405465108,0.645497224,0.416666667,4,10,0.4,Kalimantan,Dayak Kalis,2025,Postpartum-specific,S24,,,;
